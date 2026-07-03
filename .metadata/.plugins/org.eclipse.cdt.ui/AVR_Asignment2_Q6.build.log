@@ -1,0 +1,10 @@
+08:13:09 **** Incremental Build of configuration Debug for project AVR_Asignment2_Q6 ****
+make -j8 all 
+arm-none-eabi-size  AVR_Asignment2_Q6.elf 
+   text	   data	    bss	    dec	    hex	filename
+   9828	     12	   1716	  11556	   2d24	AVR_Asignment2_Q6.elf
+Finished building: default.size.stdout
+ 
+
+08:13:09 Build Finished. 0 errors, 0 warnings. (took 68ms)
+

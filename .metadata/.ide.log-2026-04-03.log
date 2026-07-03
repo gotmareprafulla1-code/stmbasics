@@ -1,0 +1,15 @@
+2026-04-04 04:28:05,030 [INFO] WebApp:194 - Connection lost
+2026-04-04 04:28:05,586 [INFO] WebApp:191 - Connection restablished
+2026-04-04 04:50:39,330 [INFO] WebApp:194 - Connection lost
+2026-04-04 04:50:43,872 [INFO] WebApp:191 - Connection restablished
+2026-04-04 04:50:56,156 [INFO] WebApp:194 - Connection lost
+2026-04-04 04:50:56,329 [INFO] WebApp:191 - Connection restablished
+2026-04-04 04:55:23,101 [INFO] MainUpdater:2872 - connection check result : 10
+2026-04-04 04:55:23,187 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2026-04-04 04:55:23,188 [INFO] MultiScanPanel:200 - Auto-refresh data requested => check proxy status ongoing
+2026-04-04 04:55:23,189 [INFO] FinderPluginLoader:95 - Searching for filters in installed packs
+2026-04-04 04:55:24,792 [INFO] LoadUrlFilesThread:185 - End of LoadServerUrlFiles without Thread
+2026-04-04 04:55:24,792 [INFO] DetailPanel:341 - Set advertising image to /home/desd/STM32Cube/Repository//en.prom-stm32c5-0326.jpg
+2026-04-04 04:55:27,821 [INFO] McuFinderGlobals:76 - Set McuFinderConnectedMode to true
+2026-04-04 04:55:28,132 [INFO] ApiDb:448 - Save user favorites file /home/desd/.stm32cubeide/favorites.mcus.txt: 1 item(s)
+2026-04-04 04:55:28,132 [INFO] ApiDb:452 - User favorites MCUs=[STM32F407VGT6]

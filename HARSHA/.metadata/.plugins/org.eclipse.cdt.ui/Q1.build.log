@@ -1,0 +1,64 @@
+08:28:30 **** Incremental Build of configuration Debug for project Q1 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:44:1: error: unknown type name 'UART_HandleTypeDef'; did you mean 'TIM_HandleTypeDef'?
+   44 | UART_HandleTypeDef huart4;
+      | ^~~~~~~~~~~~~~~~~~
+      | TIM_HandleTypeDef
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:97:3: warning: implicit declaration of function 'HAL_UART_Receive_DMA' [-Wimplicit-function-declaration]
+   97 |   HAL_UART_Receive_DMA(&huart4, (uint8_t*)&Dma_Buff, 1);
+      |   ^~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'MX_UART4_Init':
+../Core/Src/main.c:167:9: error: request for member 'Instance' in something not a structure or union
+  167 |   huart4.Instance = UART4;
+      |         ^
+../Core/Src/main.c:168:9: error: request for member 'Init' in something not a structure or union
+  168 |   huart4.Init.BaudRate = 115200;
+      |         ^
+../Core/Src/main.c:169:9: error: request for member 'Init' in something not a structure or union
+  169 |   huart4.Init.WordLength = UART_WORDLENGTH_8B;
+      |         ^
+../Core/Src/main.c:169:28: error: 'UART_WORDLENGTH_8B' undeclared (first use in this function)
+  169 |   huart4.Init.WordLength = UART_WORDLENGTH_8B;
+      |                            ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:169:28: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:170:9: error: request for member 'Init' in something not a structure or union
+  170 |   huart4.Init.StopBits = UART_STOPBITS_1;
+      |         ^
+../Core/Src/main.c:170:26: error: 'UART_STOPBITS_1' undeclared (first use in this function)
+  170 |   huart4.Init.StopBits = UART_STOPBITS_1;
+      |                          ^~~~~~~~~~~~~~~
+../Core/Src/main.c:171:9: error: request for member 'Init' in something not a structure or union
+  171 |   huart4.Init.Parity = UART_PARITY_NONE;
+      |         ^
+../Core/Src/main.c:171:24: error: 'UART_PARITY_NONE' undeclared (first use in this function)
+  171 |   huart4.Init.Parity = UART_PARITY_NONE;
+      |                        ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:172:9: error: request for member 'Init' in something not a structure or union
+  172 |   huart4.Init.Mode = UART_MODE_TX_RX;
+      |         ^
+../Core/Src/main.c:172:22: error: 'UART_MODE_TX_RX' undeclared (first use in this function)
+  172 |   huart4.Init.Mode = UART_MODE_TX_RX;
+      |                      ^~~~~~~~~~~~~~~
+../Core/Src/main.c:173:9: error: request for member 'Init' in something not a structure or union
+  173 |   huart4.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+      |         ^
+../Core/Src/main.c:173:27: error: 'UART_HWCONTROL_NONE' undeclared (first use in this function)
+  173 |   huart4.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+      |                           ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:174:9: error: request for member 'Init' in something not a structure or union
+  174 |   huart4.Init.OverSampling = UART_OVERSAMPLING_16;
+      |         ^
+../Core/Src/main.c:174:30: error: 'UART_OVERSAMPLING_16' undeclared (first use in this function)
+  174 |   huart4.Init.OverSampling = UART_OVERSAMPLING_16;
+      |                              ^~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:175:7: warning: implicit declaration of function 'HAL_UART_Init'; did you mean 'MX_UART4_Init'? [-Wimplicit-function-declaration]
+  175 |   if (HAL_UART_Init(&huart4) != HAL_OK)
+      |       ^~~~~~~~~~~~~
+      |       MX_UART4_Init
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+
+08:28:30 Build Failed. 16 errors, 2 warnings. (took 521ms)
+

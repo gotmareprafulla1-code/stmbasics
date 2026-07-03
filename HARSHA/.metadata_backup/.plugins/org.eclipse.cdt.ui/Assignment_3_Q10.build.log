@@ -1,0 +1,10 @@
+21:01:46 **** Incremental Build of configuration Debug for project Assignment_3_Q10 ****
+make -j8 all 
+arm-none-eabi-size  Assignment_3_Q10.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8360	     12	   1644	  10016	   2720	Assignment_3_Q10.elf
+Finished building: default.size.stdout
+ 
+
+21:01:46 Build Finished. 0 errors, 0 warnings. (took 124ms)
+

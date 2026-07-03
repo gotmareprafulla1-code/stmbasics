@@ -1,0 +1,17 @@
+23:52:14 **** Incremental Build of configuration Debug for project Demo_004 ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "Demo_004.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/desd/STM32CubeIDE/workspace_1.18.0/Demo_004/STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Demo_004.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Demo_004.elf
+ 
+arm-none-eabi-size  Demo_004.elf 
+arm-none-eabi-objdump -h -S Demo_004.elf  > "Demo_004.list"
+   text	   data	    bss	    dec	    hex	filename
+   3572	     92	   1900	   5564	   15bc	Demo_004.elf
+Finished building: default.size.stdout
+ 
+Finished building: Demo_004.list
+ 
+
+23:52:14 Build Finished. 0 errors, 0 warnings. (took 120ms)
+

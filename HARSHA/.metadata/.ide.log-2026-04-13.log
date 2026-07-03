@@ -1,0 +1,106 @@
+2026-04-14 00:17:59,827 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,572x231,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-04-14 00:18:01,041 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-04-14 00:18:06,743 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 429895304 Bytes (940572672)
+2026-04-14 00:18:06,832 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 452963976 Bytes (940572672)
+2026-04-14 00:18:07,159 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 488615560 Bytes (940572672)
+2026-04-14 00:18:07,454 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2026-04-14 00:18:07,454 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2026-04-14 00:18:07,455 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2026-04-14 00:18:07,455 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: UART
+2026-04-14 00:18:07,455 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: UART
+2026-04-14 00:18:07,455 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2026-04-14 00:18:07,456 [INFO] CodeGenerator:882 - code generatio: config db path: /opt/st/stm32cubeide_1.18.0/plugins/com.st.stm32cube.common.mx_6.14.0.202502271554//db/
+2026-04-14 00:18:07,592 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/license.tmp_save
+2026-04-14 00:18:07,873 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/license.tmp
+2026-04-14 00:18:07,891 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/gpio.tmp_save
+2026-04-14 00:18:08,012 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/gpio.tmp
+2026-04-14 00:18:08,082 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_it.c_save
+2026-04-14 00:18:08,346 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_it.c
+2026-04-14 00:18:08,347 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_it.h_save
+2026-04-14 00:18:08,436 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_it.h
+2026-04-14 00:18:08,442 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_hal_msp.c_save
+2026-04-14 00:18:08,589 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_hal_msp.c
+2026-04-14 00:18:08,590 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/system.tmp_save
+2026-04-14 00:18:08,652 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/system.tmp
+2026-04-14 00:18:08,655 [INFO] CodeEngine:319 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_hal_conf.h_save
+2026-04-14 00:18:08,717 [INFO] CodeEngine:343 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_hal_conf.h
+2026-04-14 00:18:08,743 [INFO] ApiDbMcu:508 - Load IP Config File for UART5
+2026-04-14 00:18:08,747 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/main.h_save
+2026-04-14 00:18:08,818 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/main.h
+2026-04-14 00:18:08,820 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/main.c_save
+2026-04-14 00:18:08,940 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/main.c
+2026-04-14 00:18:09,110 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 18mS.
+2026-04-14 00:18:09,111 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0-B36
+2026-04-14 00:18:09,190 [INFO] ConfigFileManager:1590 - The Die is : DIE413
+2026-04-14 00:18:09,687 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 576mS.
+2026-04-14 00:18:09,687 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2026-04-14 00:18:09,688 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2026-04-14 00:18:37,703 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 509588592 Bytes (940572672)
+2026-04-14 00:18:37,751 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 532657264 Bytes (940572672)
+2026-04-14 00:18:38,048 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 608154736 Bytes (940572672)
+2026-04-14 00:18:38,131 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2026-04-14 00:18:38,131 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2026-04-14 00:18:38,131 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2026-04-14 00:18:38,131 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: UART
+2026-04-14 00:18:38,131 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2026-04-14 00:18:38,132 [INFO] CodeGenerator:882 - code generatio: config db path: /opt/st/stm32cubeide_1.18.0/plugins/com.st.stm32cube.common.mx_6.14.0.202502271554//db/
+2026-04-14 00:18:38,209 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/license.tmp_save
+2026-04-14 00:18:38,262 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/license.tmp
+2026-04-14 00:18:38,269 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/gpio.tmp_save
+2026-04-14 00:18:38,320 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/gpio.tmp
+2026-04-14 00:18:38,350 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_it.c_save
+2026-04-14 00:18:38,415 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_it.c
+2026-04-14 00:18:38,416 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_it.h_save
+2026-04-14 00:18:38,484 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_it.h
+2026-04-14 00:18:38,488 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_hal_msp.c_save
+2026-04-14 00:18:38,558 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_hal_msp.c
+2026-04-14 00:18:38,559 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/system.tmp_save
+2026-04-14 00:18:38,605 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/system.tmp
+2026-04-14 00:18:38,607 [INFO] CodeEngine:319 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_hal_conf.h_save
+2026-04-14 00:18:38,668 [INFO] CodeEngine:343 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_hal_conf.h
+2026-04-14 00:18:38,682 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/main.h_save
+2026-04-14 00:18:38,729 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/main.h
+2026-04-14 00:18:38,730 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/main.c_save
+2026-04-14 00:18:38,800 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/main.c
+2026-04-14 00:18:39,044 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 17mS.
+2026-04-14 00:18:39,045 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0-B36
+2026-04-14 00:18:39,114 [INFO] ConfigFileManager:1590 - The Die is : DIE413
+2026-04-14 00:18:39,525 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 480mS.
+2026-04-14 00:18:39,525 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2026-04-14 00:18:39,526 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2026-04-14 00:18:45,299 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,572x231,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-04-14 00:18:46,411 [INFO] NvicIntPanel:101 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-04-14 00:18:49,208 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 642024088 Bytes (940572672)
+2026-04-14 00:18:49,275 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 664566424 Bytes (940572672)
+2026-04-14 00:18:49,543 [INFO] UtilMem:75 - End SaveConfig() Used Memory: 698907304 Bytes (940572672)
+2026-04-14 00:18:49,739 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: SYS
+2026-04-14 00:18:49,739 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: RCC
+2026-04-14 00:18:49,739 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: NVIC
+2026-04-14 00:18:49,739 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: UART
+2026-04-14 00:18:49,739 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: UART
+2026-04-14 00:18:49,740 [INFO] BlockDiagram:2775 - set Specific Code input for plugin: GPIO
+2026-04-14 00:18:49,740 [INFO] CodeGenerator:882 - code generatio: config db path: /opt/st/stm32cubeide_1.18.0/plugins/com.st.stm32cube.common.mx_6.14.0.202502271554//db/
+2026-04-14 00:18:49,909 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/license.tmp_save
+2026-04-14 00:18:49,949 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/license.tmp
+2026-04-14 00:18:49,956 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/gpio.tmp_save
+2026-04-14 00:18:50,001 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/gpio.tmp
+2026-04-14 00:18:50,034 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_it.c_save
+2026-04-14 00:18:50,096 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_it.c
+2026-04-14 00:18:50,097 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_it.h_save
+2026-04-14 00:18:50,143 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_it.h
+2026-04-14 00:18:50,148 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_hal_msp.c_save
+2026-04-14 00:18:50,216 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/stm32f4xx_hal_msp.c
+2026-04-14 00:18:50,217 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/system.tmp_save
+2026-04-14 00:18:50,260 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/MXTmpFiles/system.tmp
+2026-04-14 00:18:50,262 [INFO] CodeEngine:319 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_hal_conf.h_save
+2026-04-14 00:18:50,314 [INFO] CodeEngine:343 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/stm32f4xx_hal_conf.h
+2026-04-14 00:18:50,326 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/main.h_save
+2026-04-14 00:18:50,374 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Inc/main.h
+2026-04-14 00:18:50,375 [INFO] CodeEngine:263 - oldGeneratedFile, /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/main.c_save
+2026-04-14 00:18:50,445 [INFO] CodeEngine:287 - Generated code: /home/desd/STM32CubeIDE/workspace_1.18.0/SET2_Q10/Core/Src/main.c
+2026-04-14 00:18:50,610 [INFO] ProjectBuilder:3324 - Time for Copy HAL[1] : 16mS.
+2026-04-14 00:18:50,611 [INFO] ProjectBuilder:4912 - Project Generator version: 4.6.0-B36
+2026-04-14 00:18:50,684 [INFO] ConfigFileManager:1590 - The Die is : DIE413
+2026-04-14 00:18:51,097 [INFO] ProjectBuilder:5191 - Time for Generating toolchain IDE Files: 486mS.
+2026-04-14 00:18:51,098 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.
+2026-04-14 00:18:51,098 [INFO] ProjectBuilder:3181 - Time for Copy CMSIS : 0mS.

@@ -1,0 +1,10 @@
+10:50:12 **** Incremental Build of configuration Debug for project SPI_COMMUNICATION ****
+make -j8 all 
+arm-none-eabi-size  SPI_COMMUNICATION.elf 
+   text	   data	    bss	    dec	    hex	filename
+  10196	     16	   1672	  11884	   2e6c	SPI_COMMUNICATION.elf
+Finished building: default.size.stdout
+ 
+
+10:50:13 Build Finished. 0 errors, 0 warnings. (took 117ms)
+

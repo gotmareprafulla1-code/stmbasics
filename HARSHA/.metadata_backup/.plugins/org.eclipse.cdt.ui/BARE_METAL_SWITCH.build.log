@@ -1,0 +1,10 @@
+12:12:39 **** Incremental Build of configuration Debug for project BARE_METAL_SWITCH ****
+make -j8 all 
+arm-none-eabi-size  BARE_METAL_SWITCH.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5052	     92	   1900	   7044	   1b84	BARE_METAL_SWITCH.elf
+Finished building: default.size.stdout
+ 
+
+12:12:39 Build Finished. 0 errors, 0 warnings. (took 67ms)
+

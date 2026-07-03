@@ -1,0 +1,4 @@
+2026-03-29 02:25:49,882 [ERROR] AdobePublisher:187 - Exception while getting the server answer: java.net.SocketTimeoutException: Read timed out
+2026-03-29 02:27:20,992 [ERROR] AdobePublisher:187 - Exception while getting the server answer: java.net.SocketTimeoutException: Read timed out
+2026-03-29 03:02:03,167 [ERROR] ConfigurationRetriever:142 - IOException on connection: Read timed out
+2026-03-29 07:09:20,660 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

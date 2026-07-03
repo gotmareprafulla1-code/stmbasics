@@ -1,0 +1,216 @@
+11:22:51 **** Incremental Build of configuration Debug for project Q1_Timer_based_Blinking ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'GPIO_Config':
+../Core/Src/main.c:35:5: warning: implicit declaration of function 'RCC_AHB1PeriphClockCmd' [-Wimplicit-function-declaration]
+   35 |     RCC_AHB1PeriphClockCmd(RCC_AHB1Periph_GPIOA | RCC_AHB1Periph_GPIOD,
+      |     ^~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:35:28: error: 'RCC_AHB1Periph_GPIOA' undeclared (first use in this function)
+   35 |     RCC_AHB1PeriphClockCmd(RCC_AHB1Periph_GPIOA | RCC_AHB1Periph_GPIOD,
+      |                            ^~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:35:28: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:35:51: error: 'RCC_AHB1Periph_GPIOD' undeclared (first use in this function)
+   35 |     RCC_AHB1PeriphClockCmd(RCC_AHB1Periph_GPIOA | RCC_AHB1Periph_GPIOD,
+      |                                                   ^~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:38:23: error: 'GPIO_InitTypeDef' has no member named 'GPIO_Pin'
+   38 |     GPIO_InitStructure.GPIO_Pin = BUTTON_PIN;
+      |                       ^
+../Core/Src/main.c:4:20: error: 'GPIO_Pin_0' undeclared (first use in this function); did you mean 'GPIO_PIN_0'?
+    4 | #define BUTTON_PIN GPIO_Pin_0
+      |                    ^~~~~~~~~~
+../Core/Src/main.c:38:35: note: in expansion of macro 'BUTTON_PIN'
+   38 |     GPIO_InitStructure.GPIO_Pin = BUTTON_PIN;
+      |                                   ^~~~~~~~~~
+../Core/Src/main.c:39:23: error: 'GPIO_InitTypeDef' has no member named 'GPIO_Mode'
+   39 |     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IPU;
+      |                       ^
+../Core/Src/main.c:39:36: error: 'GPIO_Mode_IPU' undeclared (first use in this function); did you mean 'GPIO_MODE_INPUT'?
+   39 |     GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IPU;
+      |                                    ^~~~~~~~~~~~~
+      |                                    GPIO_MODE_INPUT
+../Core/Src/main.c:40:5: warning: implicit declaration of function 'GPIO_Init'; did you mean 'GPIO_Config'? [-Wimplicit-function-declaration]
+   40 |     GPIO_Init(GPIOA, &GPIO_InitStructure);
+      |     ^~~~~~~~~
+      |     GPIO_Config
+../Core/Src/main.c:5:19: error: 'GPIO_Pin_12' undeclared (first use in this function); did you mean 'GPIO_PIN_12'?
+    5 | #define LED_PINS {GPIO_Pin_12, GPIO_Pin_13, GPIO_Pin_14, GPIO_Pin_15}
+      |                   ^~~~~~~~~~~
+../Core/Src/main.c:42:36: note: in expansion of macro 'LED_PINS'
+   42 |     for (uint8_t i = 0; i < sizeof(LED_PINS) / sizeof(GPIO_Pin_TypeDef);
+      |                                    ^~~~~~~~
+../Core/Src/main.c:5:32: error: 'GPIO_Pin_13' undeclared (first use in this function); did you mean 'GPIO_PIN_13'?
+    5 | #define LED_PINS {GPIO_Pin_12, GPIO_Pin_13, GPIO_Pin_14, GPIO_Pin_15}
+      |                                ^~~~~~~~~~~
+../Core/Src/main.c:42:36: note: in expansion of macro 'LED_PINS'
+   42 |     for (uint8_t i = 0; i < sizeof(LED_PINS) / sizeof(GPIO_Pin_TypeDef);
+      |                                    ^~~~~~~~
+../Core/Src/main.c:5:30: warning: left-hand operand of comma expression has no effect [-Wunused-value]
+    5 | #define LED_PINS {GPIO_Pin_12, GPIO_Pin_13, GPIO_Pin_14, GPIO_Pin_15}
+      |                              ^
+../Core/Src/main.c:42:36: note: in expansion of macro 'LED_PINS'
+   42 |     for (uint8_t i = 0; i < sizeof(LED_PINS) / sizeof(GPIO_Pin_TypeDef);
+      |                                    ^~~~~~~~
+../Core/Src/main.c:5:45: error: 'GPIO_Pin_14' undeclared (first use in this function); did you mean 'GPIO_PIN_14'?
+    5 | #define LED_PINS {GPIO_Pin_12, GPIO_Pin_13, GPIO_Pin_14, GPIO_Pin_15}
+      |                                             ^~~~~~~~~~~
+../Core/Src/main.c:42:36: note: in expansion of macro 'LED_PINS'
+   42 |     for (uint8_t i = 0; i < sizeof(LED_PINS) / sizeof(GPIO_Pin_TypeDef);
+      |                                    ^~~~~~~~
+../Core/Src/main.c:5:43: warning: left-hand operand of comma expression has no effect [-Wunused-value]
+    5 | #define LED_PINS {GPIO_Pin_12, GPIO_Pin_13, GPIO_Pin_14, GPIO_Pin_15}
+      |                                           ^
+../Core/Src/main.c:42:36: note: in expansion of macro 'LED_PINS'
+   42 |     for (uint8_t i = 0; i < sizeof(LED_PINS) / sizeof(GPIO_Pin_TypeDef);
+      |                                    ^~~~~~~~
+../Core/Src/main.c:5:58: error: 'GPIO_Pin_15' undeclared (first use in this function); did you mean 'GPIO_PIN_15'?
+    5 | #define LED_PINS {GPIO_Pin_12, GPIO_Pin_13, GPIO_Pin_14, GPIO_Pin_15}
+      |                                                          ^~~~~~~~~~~
+../Core/Src/main.c:42:36: note: in expansion of macro 'LED_PINS'
+   42 |     for (uint8_t i = 0; i < sizeof(LED_PINS) / sizeof(GPIO_Pin_TypeDef);
+      |                                    ^~~~~~~~
+../Core/Src/main.c:5:56: warning: left-hand operand of comma expression has no effect [-Wunused-value]
+    5 | #define LED_PINS {GPIO_Pin_12, GPIO_Pin_13, GPIO_Pin_14, GPIO_Pin_15}
+      |                                                        ^
+../Core/Src/main.c:42:36: note: in expansion of macro 'LED_PINS'
+   42 |     for (uint8_t i = 0; i < sizeof(LED_PINS) / sizeof(GPIO_Pin_TypeDef);
+      |                                    ^~~~~~~~
+../Core/Src/main.c:5:69: error: expected ';' before '}' token
+    5 | #define LED_PINS {GPIO_Pin_12, GPIO_Pin_13, GPIO_Pin_14, GPIO_Pin_15}
+      |                                                                     ^
+../Core/Src/main.c:42:36: note: in expansion of macro 'LED_PINS'
+   42 |     for (uint8_t i = 0; i < sizeof(LED_PINS) / sizeof(GPIO_Pin_TypeDef);
+      |                                    ^~~~~~~~
+../Core/Src/main.c:42:55: error: 'GPIO_Pin_TypeDef' undeclared (first use in this function); did you mean 'GPIO_InitTypeDef'?
+   42 |     for (uint8_t i = 0; i < sizeof(LED_PINS) / sizeof(GPIO_Pin_TypeDef);
+      |                                                       ^~~~~~~~~~~~~~~~
+      |                                                       GPIO_InitTypeDef
+../Core/Src/main.c:45:27: error: 'GPIO_InitTypeDef' has no member named 'GPIO_Pin'
+   45 |         GPIO_InitStructure.GPIO_Pin = LED_PINS[i];
+      |                           ^
+../Core/Src/main.c:5:18: error: expected expression before '{' token
+    5 | #define LED_PINS {GPIO_Pin_12, GPIO_Pin_13, GPIO_Pin_14, GPIO_Pin_15}
+      |                  ^
+../Core/Src/main.c:45:39: note: in expansion of macro 'LED_PINS'
+   45 |         GPIO_InitStructure.GPIO_Pin = LED_PINS[i];
+      |                                       ^~~~~~~~
+../Core/Src/main.c:46:27: error: 'GPIO_InitTypeDef' has no member named 'GPIO_Mode'
+   46 |         GPIO_InitStructure.GPIO_Mode = GPIO_Mode_OUT;
+      |                           ^
+../Core/Src/main.c:46:40: error: 'GPIO_Mode_OUT' undeclared (first use in this function); did you mean 'GPIO_MODE_INPUT'?
+   46 |         GPIO_InitStructure.GPIO_Mode = GPIO_Mode_OUT;
+      |                                        ^~~~~~~~~~~~~
+      |                                        GPIO_MODE_INPUT
+../Core/Src/main.c:47:27: error: 'GPIO_InitTypeDef' has no member named 'GPIO_OType'
+   47 |         GPIO_InitStructure.GPIO_OType = GPIO_OType_PP;
+      |                           ^
+../Core/Src/main.c:47:41: error: 'GPIO_OType_PP' undeclared (first use in this function); did you mean 'GPIO_TypeDef'?
+   47 |         GPIO_InitStructure.GPIO_OType = GPIO_OType_PP;
+      |                                         ^~~~~~~~~~~~~
+      |                                         GPIO_TypeDef
+../Core/Src/main.c:48:27: error: 'GPIO_InitTypeDef' has no member named 'GPIO_Speed'
+   48 |         GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
+      |                           ^
+../Core/Src/main.c:48:41: error: 'GPIO_Speed_50MHz' undeclared (first use in this function)
+   48 |         GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
+      |                                         ^~~~~~~~~~~~~~~~
+../Core/Src/main.c:49:27: error: 'GPIO_InitTypeDef' has no member named 'GPIO_PuPd'
+   49 |         GPIO_InitStructure.GPIO_PuPd = GPIO_PuPd_NOPULL;
+      |                           ^
+../Core/Src/main.c:49:40: error: 'GPIO_PuPd_NOPULL' undeclared (first use in this function); did you mean 'GPIO_NOPULL'?
+   49 |         GPIO_InitStructure.GPIO_PuPd = GPIO_PuPd_NOPULL;
+      |                                        ^~~~~~~~~~~~~~~~
+      |                                        GPIO_NOPULL
+../Core/Src/main.c: In function 'I2C_Config':
+../Core/Src/main.c:56:5: error: unknown type name 'I2C_InitTypeDef'; did you mean 'DMA_InitTypeDef'?
+   56 |     I2C_InitTypeDef I2C_InitStructure;
+      |     ^~~~~~~~~~~~~~~
+      |     DMA_InitTypeDef
+../Core/Src/main.c:58:5: warning: implicit declaration of function 'RCC_APB1PeriphClockCmd' [-Wimplicit-function-declaration]
+   58 |     RCC_APB1PeriphClockCmd(RCC_APB1Periph_I2C1, ENABLE);
+      |     ^~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:58:28: error: 'RCC_APB1Periph_I2C1' undeclared (first use in this function)
+   58 |     RCC_APB1PeriphClockCmd(RCC_APB1Periph_I2C1, ENABLE);
+      |                            ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:60:22: error: request for member 'I2C_Mode' in something not a structure or union
+   60 |     I2C_InitStructure.I2C_Mode = I2C_Mode_I2C;
+      |                      ^
+../Core/Src/main.c:60:34: error: 'I2C_Mode_I2C' undeclared (first use in this function)
+   60 |     I2C_InitStructure.I2C_Mode = I2C_Mode_I2C;
+      |                                  ^~~~~~~~~~~~
+../Core/Src/main.c:61:22: error: request for member 'I2C_DutyCycle' in something not a structure or union
+   61 |     I2C_InitStructure.I2C_DutyCycle = I2C_DutyCycle_2;
+      |                      ^
+../Core/Src/main.c:61:39: error: 'I2C_DutyCycle_2' undeclared (first use in this function)
+   61 |     I2C_InitStructure.I2C_DutyCycle = I2C_DutyCycle_2;
+      |                                       ^~~~~~~~~~~~~~~
+../Core/Src/main.c:62:22: error: request for member 'I2C_OwnAddress1' in something not a structure or union
+   62 |     I2C_InitStructure.I2C_OwnAddress1 = I2C_ADDRESS;
+      |                      ^
+../Core/Src/main.c:63:22: error: request for member 'I2C_Ack' in something not a structure or union
+   63 |     I2C_InitStructure.I2C_Ack = I2C_Ack_Enable;
+      |                      ^
+../Core/Src/main.c:63:33: error: 'I2C_Ack_Enable' undeclared (first use in this function)
+   63 |     I2C_InitStructure.I2C_Ack = I2C_Ack_Enable;
+      |                                 ^~~~~~~~~~~~~~
+../Core/Src/main.c:64:22: error: request for member 'I2C_AcknowledgedAddress' in something not a structure or union
+   64 |     I2C_InitStructure.I2C_AcknowledgedAddress =
+      |                      ^
+../Core/Src/main.c:65:1: error: 'I2C_AcknowledgedAddress_7bit' undeclared (first use in this function)
+   65 | I2C_AcknowledgedAddress_7bit;
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:66:22: error: request for member 'I2C_ClockSpeed' in something not a structure or union
+   66 |     I2C_InitStructure.I2C_ClockSpeed = 100000;
+      |                      ^
+../Core/Src/main.c:67:5: warning: implicit declaration of function 'I2C_Init' [-Wimplicit-function-declaration]
+   67 |     I2C_Init(I2C1, &I2C_InitStructure);
+      |     ^~~~~~~~
+../Core/Src/main.c:69:5: warning: implicit declaration of function 'I2C_Cmd' [-Wimplicit-function-declaration]
+   69 |     I2C_Cmd(I2C1, ENABLE);
+      |     ^~~~~~~
+../Core/Src/main.c: In function 'Button_Read':
+../Core/Src/main.c:74:14: warning: implicit declaration of function 'GPIO_ReadInputDataBit' [-Wimplicit-function-declaration]
+   74 |     return !(GPIO_ReadInputDataBit(GPIOA, BUTTON_PIN));
+      |              ^~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:4:20: error: 'GPIO_Pin_0' undeclared (first use in this function); did you mean 'GPIO_PIN_0'?
+    4 | #define BUTTON_PIN GPIO_Pin_0
+      |                    ^~~~~~~~~~
+../Core/Src/main.c:74:43: note: in expansion of macro 'BUTTON_PIN'
+   74 |     return !(GPIO_ReadInputDataBit(GPIOA, BUTTON_PIN));
+      |                                           ^~~~~~~~~~
+../Core/Src/main.c: In function 'Send_LEDS_State':
+../Core/Src/main.c:81:5: warning: implicit declaration of function 'I2C_GenerateSTART' [-Wimplicit-function-declaration]
+   81 |     I2C_GenerateSTART(I2C1, ENABLE);
+      |     ^~~~~~~~~~~~~~~~~
+../Core/Src/main.c:82:13: warning: implicit declaration of function 'I2C_CheckEvent' [-Wimplicit-function-declaration]
+   82 |     while (!I2C_CheckEvent(I2C1, I2C_EVENT_MASTER_MODE_SELECT));
+      |             ^~~~~~~~~~~~~~
+../Core/Src/main.c:82:34: error: 'I2C_EVENT_MASTER_MODE_SELECT' undeclared (first use in this function)
+   82 |     while (!I2C_CheckEvent(I2C1, I2C_EVENT_MASTER_MODE_SELECT));
+      |                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:84:5: warning: implicit declaration of function 'I2C_Send7bitAddress' [-Wimplicit-function-declaration]
+   84 |     I2C_Send7bitAddress(I2C1, I2C_ADDRESS, I2C_Direction_Transmitter);
+      |     ^~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:84:44: error: 'I2C_Direction_Transmitter' undeclared (first use in this function)
+   84 |     I2C_Send7bitAddress(I2C1, I2C_ADDRESS, I2C_Direction_Transmitter);
+      |                                            ^~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:86:1: error: 'I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED' undeclared (first use in this function)
+   86 | I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED));
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:90:9: warning: implicit declaration of function 'I2C_SendData' [-Wimplicit-function-declaration]
+   90 |         I2C_SendData(I2C1, data[i]);
+      |         ^~~~~~~~~~~~
+../Core/Src/main.c:92:1: error: 'I2C_EVENT_MASTER_BYTE_TRANSMITTED' undeclared (first use in this function)
+   92 | I2C_EVENT_MASTER_BYTE_TRANSMITTED));
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:95:5: warning: implicit declaration of function 'I2C_GenerateSTOP' [-Wimplicit-function-declaration]
+   95 |     I2C_GenerateSTOP(I2C1, ENABLE);
+      |     ^~~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'Button_Read':
+../Core/Src/main.c:75:1: warning: control reaches end of non-void function [-Wreturn-type]
+   75 | }
+      | ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+
+11:22:56 Build Failed. 40 errors, 15 warnings. (took 5s.426ms)
+

@@ -1,0 +1,17 @@
+23:05:07 **** Incremental Build of configuration Debug for project set_2_Q2 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "set_2_Q2.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/desd/STM32CubeIDE/workspace_1.18.0/set_2_Q2/STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="set_2_Q2.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: set_2_Q2.elf
+ 
+arm-none-eabi-size  set_2_Q2.elf 
+arm-none-eabi-objdump -h -S set_2_Q2.elf  > "set_2_Q2.list"
+   text	   data	    bss	    dec	    hex	filename
+   8436	     12	   1644	  10092	   276c	set_2_Q2.elf
+Finished building: default.size.stdout
+ 
+Finished building: set_2_Q2.list
+ 
+
+23:05:08 Build Finished. 0 errors, 0 warnings. (took 327ms)
+

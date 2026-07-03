@@ -1,0 +1,10 @@
+10:55:06 **** Incremental Build of configuration Debug for project Access_Level ****
+make -j8 all 
+arm-none-eabi-size  Access_Level.elf 
+   text	   data	    bss	    dec	    hex	filename
+   3644	     92	   1900	   5636	   1604	Access_Level.elf
+Finished building: default.size.stdout
+ 
+
+10:55:06 Build Finished. 0 errors, 0 warnings. (took 68ms)
+

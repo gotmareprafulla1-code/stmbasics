@@ -1,0 +1,10 @@
+19:30:19 **** Build of configuration Debug for project TWO_WAY_COMMUNICATION ****
+make -j8 all 
+arm-none-eabi-size  TWO_WAY_COMMUNICATION.elf 
+   text	   data	    bss	    dec	    hex	filename
+  11216	     12	   1732	  12960	   32a0	TWO_WAY_COMMUNICATION.elf
+Finished building: default.size.stdout
+ 
+
+19:30:19 Build Finished. 0 errors, 0 warnings. (took 127ms)
+

@@ -1,0 +1,120 @@
+21:43:43 **** Incremental Build of configuration Debug for project UART_ASSIGNMENT_6_Q13 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:108:53: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+  108 |       HAL_UART_Transmit(&huart4, (uint8_t *)tx_msg, strlen(tx_msg), 100);
+      |                                                     ^~~~~~
+../Core/Src/main.c:21:1: note: include '<string.h>' or provide a declaration of 'strlen'
+   20 | #include "main.h"
+  +++ |+#include <string.h>
+   21 | 
+../Core/Src/main.c:108:53: warning: incompatible implicit declaration of built-in function 'strlen' [-Wbuiltin-declaration-mismatch]
+  108 |       HAL_UART_Transmit(&huart4, (uint8_t *)tx_msg, strlen(tx_msg), 100);
+      |                                                     ^~~~~~
+../Core/Src/main.c:108:53: note: include '<string.h>' or provide a declaration of 'strlen'
+../Core/Src/main.c:97:8: warning: unused variable 'tx' [-Wunused-variable]
+   97 |   char tx[30]= "Hello Saurabh\r\n";
+      |        ^~
+../Core/Src/main.c:96:11: warning: unused variable 'rx_buffer' [-Wunused-variable]
+   96 |   uint8_t rx_buffer[30];
+      |           ^~~~~~~~~
+arm-none-eabi-gcc -o "UART_ASSIGNMENT_6_Q13.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/desd/STM32CubeIDE/workspace_1.18.0/UART_ASSIGNMENT_6_Q13/STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_ASSIGNMENT_6_Q13.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_ASSIGNMENT_6_Q13.elf
+ 
+arm-none-eabi-size  UART_ASSIGNMENT_6_Q13.elf 
+arm-none-eabi-objdump -h -S UART_ASSIGNMENT_6_Q13.elf  > "UART_ASSIGNMENT_6_Q13.list"
+   text	   data	    bss	    dec	    hex	filename
+  11308	     12	   1716	  13036	   32ec	UART_ASSIGNMENT_6_Q13.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_ASSIGNMENT_6_Q13.list
+ 
+21:43:45 **** Incremental Build of configuration Debug for project UART_ASSIGNMENT_6_Q13 ****
+make -j8 all 
+arm-none-eabi-size  UART_ASSIGNMENT_6_Q13.elf 
+   text	   data	    bss	    dec	    hex	filename
+  11308	     12	   1716	  13036	   32ec	UART_ASSIGNMENT_6_Q13.elf
+Finished building: default.size.stdout
+ 
+21:44:29 **** Incremental Build of configuration Debug for project UART_ASSIGNMENT_6_Q13 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:97:8: warning: unused variable 'tx' [-Wunused-variable]
+   97 |   char tx[30]= "Hello Saurabh\r\n";
+      |        ^~
+../Core/Src/main.c:96:11: warning: unused variable 'rx_buffer' [-Wunused-variable]
+   96 |   uint8_t rx_buffer[30];
+      |           ^~~~~~~~~
+arm-none-eabi-gcc -o "UART_ASSIGNMENT_6_Q13.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/desd/STM32CubeIDE/workspace_1.18.0/UART_ASSIGNMENT_6_Q13/STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_ASSIGNMENT_6_Q13.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_ASSIGNMENT_6_Q13.elf
+ 
+arm-none-eabi-size  UART_ASSIGNMENT_6_Q13.elf 
+arm-none-eabi-objdump -h -S UART_ASSIGNMENT_6_Q13.elf  > "UART_ASSIGNMENT_6_Q13.list"
+   text	   data	    bss	    dec	    hex	filename
+  11280	     12	   1716	  13008	   32d0	UART_ASSIGNMENT_6_Q13.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_ASSIGNMENT_6_Q13.list
+ 
+21:45:35 **** Incremental Build of configuration Debug for project UART_ASSIGNMENT_6_Q13 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:108:53: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+  108 |       HAL_UART_Transmit(&huart4, (uint8_t *)tx_msg, strlen(tx_msg), 100);
+      |                                                     ^~~~~~
+../Core/Src/main.c:21:1: note: include '<string.h>' or provide a declaration of 'strlen'
+   20 | #include "main.h"
+  +++ |+#include <string.h>
+   21 | 
+../Core/Src/main.c:108:53: warning: incompatible implicit declaration of built-in function 'strlen' [-Wbuiltin-declaration-mismatch]
+  108 |       HAL_UART_Transmit(&huart4, (uint8_t *)tx_msg, strlen(tx_msg), 100);
+      |                                                     ^~~~~~
+../Core/Src/main.c:108:53: note: include '<string.h>' or provide a declaration of 'strlen'
+../Core/Src/main.c:112:65: error: 'rx_msg' undeclared (first use in this function); did you mean 'tx_msg'?
+  112 |       if (HAL_UART_Receive(&huart4, (uint8_t *)&rx_byte, strlen(rx_msg), HAL_MAX_DELAY) == HAL_OK)
+      |                                                                 ^~~~~~
+      |                                                                 tx_msg
+../Core/Src/main.c:112:65: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+21:45:46 **** Incremental Build of configuration Debug for project UART_ASSIGNMENT_6_Q13 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F407xx -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:108:53: warning: implicit declaration of function 'strlen' [-Wimplicit-function-declaration]
+  108 |       HAL_UART_Transmit(&huart4, (uint8_t *)tx_msg, strlen(tx_msg), 100);
+      |                                                     ^~~~~~
+../Core/Src/main.c:21:1: note: include '<string.h>' or provide a declaration of 'strlen'
+   20 | #include "main.h"
+  +++ |+#include <string.h>
+   21 | 
+../Core/Src/main.c:108:53: warning: incompatible implicit declaration of built-in function 'strlen' [-Wbuiltin-declaration-mismatch]
+  108 |       HAL_UART_Transmit(&huart4, (uint8_t *)tx_msg, strlen(tx_msg), 100);
+      |                                                     ^~~~~~
+../Core/Src/main.c:108:53: note: include '<string.h>' or provide a declaration of 'strlen'
+../Core/Src/main.c:112:65: warning: passing argument 1 of 'strlen' makes pointer from integer without a cast [-Wint-conversion]
+  112 |       if (HAL_UART_Receive(&huart4, (uint8_t *)&rx_byte, strlen(rx_byte), HAL_MAX_DELAY) == HAL_OK)
+      |                                                                 ^~~~~~~
+      |                                                                 |
+      |                                                                 char
+../Core/Src/main.c:112:65: note: expected 'const char *' but argument is of type 'char'
+../Core/Src/main.c:115:66: warning: passing argument 1 of 'strlen' makes pointer from integer without a cast [-Wint-conversion]
+  115 |           HAL_UART_Transmit(&huart5, (uint8_t *)&rx_byte, strlen(rx_byte), 100);
+      |                                                                  ^~~~~~~
+      |                                                                  |
+      |                                                                  char
+../Core/Src/main.c:115:66: note: expected 'const char *' but argument is of type 'char'
+arm-none-eabi-gcc -o "UART_ASSIGNMENT_6_Q13.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/desd/STM32CubeIDE/workspace_1.18.0/UART_ASSIGNMENT_6_Q13/STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="UART_ASSIGNMENT_6_Q13.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: UART_ASSIGNMENT_6_Q13.elf
+ 
+arm-none-eabi-size  UART_ASSIGNMENT_6_Q13.elf 
+arm-none-eabi-objdump -h -S UART_ASSIGNMENT_6_Q13.elf  > "UART_ASSIGNMENT_6_Q13.list"
+   text	   data	    bss	    dec	    hex	filename
+  11268	     12	   1716	  12996	   32c4	UART_ASSIGNMENT_6_Q13.elf
+Finished building: default.size.stdout
+ 
+Finished building: UART_ASSIGNMENT_6_Q13.list
+ 

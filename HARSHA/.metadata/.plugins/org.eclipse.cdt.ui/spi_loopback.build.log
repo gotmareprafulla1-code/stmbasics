@@ -1,0 +1,10 @@
+16:08:33 **** Incremental Build of configuration Debug for project spi_loopback ****
+make -j8 all 
+arm-none-eabi-size  spi_loopback.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8628	     12	   1660	  10300	   283c	spi_loopback.elf
+Finished building: default.size.stdout
+ 
+
+16:08:33 Build Finished. 0 errors, 0 warnings. (took 139ms)
+

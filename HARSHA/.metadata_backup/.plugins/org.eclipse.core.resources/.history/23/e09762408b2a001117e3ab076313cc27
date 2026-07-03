@@ -1,0 +1,32 @@
+#include "stm32f4xx.h" // Replace with your specific chip header
+
+void GPIO_Init(void) {
+    // 1. Enable Clocks for GPIOA (LED) and GPIOC (Button)
+    RCC->AHB1ENR |= (1 << 0); // Enable GPIOA clock
+    RCC->AHB1ENR |= (1 << 2); // Enable GPIOC clock
+
+    // 2. Configure PA5 as Output (LED)
+    // MODER bits: 00=Input, 01=Output, 10=Alternate, 11=Analog
+    GPIOA->MODER &= ~(3 << (5 * 2)); // Clear bits
+    GPIOA->MODER |=  (1 << (5 * 2)); // Set as Output (01)
+
+    // 3. Configure PC13 as Input (Button)
+    GPIOC->MODER &= ~(3 << (13 * 2)); // Set as Input (00)
+
+    // Optional: Enable Pull-up resistor for button if not on board
+    // GPIOC->PUPDR |= (1 << (13 * 2));
+}
+
+int main(void) {
+    GPIO_Init();
+
+    while (1) {
+        // Check if Button (PC13) is pressed
+        // Note: Many buttons are "Active Low" (0 when pressed)
+        if (!(GPIOC->IDR & (1 << 13))) {
+            GPIOA->ODR |= (1 << 5);  // Turn LED ON
+        } else {
+            GPIOA->ODR &= ~(1 << 5); // Turn LED OFF
+        }
+    }
+}

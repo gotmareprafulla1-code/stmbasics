@@ -1,0 +1,36 @@
+00:06:24 **** Incremental Build of configuration Debug for project baremetal_blink_led ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F407VGTx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:74:19: warning: unused variable 'but_ODReg' [-Wunused-variable]
+   74 |         uint32_t *but_ODReg =  (uint32_t*)0x40020C14;//0x48001000 [BASE] + 0x14 [OFFSET]
+      |                   ^~~~~~~~~
+../Src/main.c:73:19: warning: unused variable 'but_PortEModeReg' [-Wunused-variable]
+   73 |         uint32_t *but_PortEModeReg = (uint32_t*)0x40020C00;//0x48001000 [BASE] + 0x00 [OFFSET]
+      |                   ^~~~~~~~~~~~~~~~
+../Src/main.c:72:19: warning: unused variable 'but_ClkCtrlReg' [-Wunused-variable]
+   72 |         uint32_t *but_ClkCtrlReg =   (uint32_t*)0x40023830;//0x40021000 [BASE] + 0x14 [OFFSET]
+      |                   ^~~~~~~~~~~~~~
+../Src/main.c:70:19: warning: unused variable 'pODReg' [-Wunused-variable]
+   70 |         uint32_t *pODReg =  (uint32_t*)0x40020C14;//0x48001000 [BASE] + 0x14 [OFFSET]
+      |                   ^~~~~~
+../Src/main.c:69:19: warning: unused variable 'pPortEModeReg' [-Wunused-variable]
+   69 |         uint32_t *pPortEModeReg = (uint32_t*)0x40020C00;//0x48001000 [BASE] + 0x00 [OFFSET]
+      |                   ^~~~~~~~~~~~~
+../Src/main.c:68:19: warning: unused variable 'pClkCtrlReg' [-Wunused-variable]
+   68 |         uint32_t *pClkCtrlReg =   (uint32_t*)0x40023830;//0x40021000 [BASE] + 0x14 [OFFSET]
+      |                   ^~~~~~~~~~~
+arm-none-eabi-gcc -o "baremetal_blink_led.elf" @"objects.list"   -mcpu=cortex-m4 -T"/home/desd/STM32CubeIDE/workspace_1.18.0/baremetal_blink_led/STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="baremetal_blink_led.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: baremetal_blink_led.elf
+ 
+arm-none-eabi-size  baremetal_blink_led.elf 
+arm-none-eabi-objdump -h -S baremetal_blink_led.elf  > "baremetal_blink_led.list"
+   text	   data	    bss	    dec	    hex	filename
+   3444	     92	   1900	   5436	   153c	baremetal_blink_led.elf
+Finished building: default.size.stdout
+ 
+Finished building: baremetal_blink_led.list
+ 
+
+00:06:24 Build Finished. 0 errors, 6 warnings. (took 194ms)
+
